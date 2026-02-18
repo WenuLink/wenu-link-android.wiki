@@ -13,7 +13,16 @@ cd WenuLink
 
 ### DJI SDK API Key
 
-Obtain a valid [DJI Developer API Key](https://developer.dji.com/) and add it to:
+Obtain a valid [DJI Developer AppKey](https://developer.dji.com/).
+
+In Developer Center select Apps and create a new app:
+![Screenshot DJI Developer Center](https://github.com/user-attachments/assets/2f5e3216-0b66-4cb0-939d-ae29c460be3d)
+
+Provide details and request the key. Once the E-Mail is confirmed you can copy the App Key from App details:
+
+![Screenshot DJI App Key](https://github.com/user-attachments/assets/c9917d51-eff7-4ba4-a2ff-2f375cbc76be)
+
+Add the App Key to:
 
 `app/src/main/res/values/keys.xml`
 ```
