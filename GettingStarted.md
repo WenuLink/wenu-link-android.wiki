@@ -92,4 +92,5 @@ npm start
 | Problem | Possible Cause | Recommended Solution |
 |--------|----------------|--------------------|
 | SDK fails to register | Missing/invalid API key or poor internet connection | Verify DJI key and internet connection |
+| App crashes with FATAL Sig 11 (SIGSEGV) Code 2 (ACCERR)| DJI SDK has permission error | Use a real device instead of emulator |
 
