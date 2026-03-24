@@ -22,16 +22,12 @@ Provide details and request the key. Once the E-Mail is confirmed you can copy t
 
 ![Screenshot DJI App Key](https://github.com/user-attachments/assets/c9917d51-eff7-4ba4-a2ff-2f375cbc76be)
 
-Add the App Key to:
 
-`app/src/main/res/values/keys.xml`
-```
-<resources>
-    <string name="dji_key" translatable="false">"Y0urDJ1k3yH3r3"</string>
-</resources>
-```
+Copy the file `local.properties.example`, rename it to `local.properties` and add the App Key:
 
-If the file does not exist, create it manually.
+```
+dji.api.key=Y0urDJ1k3yH3r3
+```
 
 
 ### WebRTC and GCS Network Setup
