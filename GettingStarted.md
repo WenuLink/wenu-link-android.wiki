@@ -7,7 +7,7 @@ This guide will help you set up your environment and run the Android app for loc
 
 Clone the project:
 ```
-git clone https://github.com/angel-ayala/wenu-link-android
+git clone https://github.com/WenuLink/wenu-link-android
 cd WenuLink
 ```
 
