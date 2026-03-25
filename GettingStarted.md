@@ -45,7 +45,7 @@ Line: `private val signalingServer = "ws://<YOUR_LOCAL_IP>:8090"`
 
 Path: `app/src/main/java/org/WenuLink/mavlink/MAVLinkService.kt`
 
-Line: `private const val endpointAddress = "<YOUR_LOCAL_IP>"`
+Line: `private var endpoint = Endpoint("<YOUR_LOCAL_IP>", 14550)`
 
 ## > Service Execution Flow
 
