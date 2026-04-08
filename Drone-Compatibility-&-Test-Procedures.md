@@ -43,9 +43,9 @@ The table below summarizes which drone models have been tested with WenuLink and
 | Spark | — | — | — | — | Awaiting Test |
 **Legend:** ✅ Pass · ⚠️ Partial · ❌ Fail · — Not tested
 
-Models with "Awaiting Test" should be theoretically supported because [DJI MSDK v4 supports these models](https://sdk-forum.dji.net/hc/en-us/articles/25516653720601-What-devices-does-Mobile-SDK-4-support?brand_id=1017958). But to be reliable testing drone models with WenuLink is crucial.
+> Models with "Awaiting Test" should be theoretically supported because [DJI MSDK v4 supports these models](https://sdk-forum.dji.net/hc/en-us/articles/25516653720601-What-devices-does-Mobile-SDK-4-support?brand_id=1017958). But to be reliable testing drone models with WenuLink is crucial.
 
-> Help us fill this matrix! Run the tests below with your hardware and [submit a compatibility report](https://github.com/WenuLink/wenu-link-android/issues/new?template=compatibility-report.yml).
+Help us fill this matrix! Run the tests below with your hardware and [submit a compatibility report](https://github.com/WenuLink/wenu-link-android/issues/new?template=compatibility-report.yml).
 
 ---
 
