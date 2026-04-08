@@ -13,9 +13,32 @@ The table below summarizes which drone models have been tested with WenuLink and
 | Drone Model | App Version | Flight Plan | Video Capture | Photogrammetry | Reported By |
 |-------------|-------------|:-----------:|:-------------:|:--------------:|-------------|
 | DJI Mavic 2 Pro | f18a6f8 | ⚠️ Partial | — | — | TimonSchreiber [#20](https://github.com/WenuLink/wenu-link-android/issues/20) |
-| *No reports yet* | — | — | — | — | — |
+| Matrice 350 RTK | — | — | — | — | Awaiting Test |
+| DJI Air 2S | — | — | — | — | Awaiting Test |
+| DJI Mini 2 | — | — | — | — | Awaiting Test |
+| DJI Mini SE | — | — | — | — | Awaiting Test |
+| Mavic 2 Enterprise Advanced | — | — | — | — | Awaiting Test |
+| Mavic Air 2 | — | — | — | — | Awaiting Test |
+| Mavic Mini | — | — | — | — | Awaiting Test |
+| Matrice 300 RTK | — | — | — | — | Awaiting Test |
+| Matrice 200 / 210 V2 Series | — | — | — | — | Awaiting Test |
+| Phantom 4 RTK | — | — | — | — | Awaiting Test |
+| Mavic 2 Enterprise / Dual | — | — | — | — | Awaiting Test |
+| Mavic 2 Zoom | — | — | — | — | Awaiting Test |
+| Spark | — | — | — | — | Awaiting Test |
+| Matrice 200 / 210 Series | — | — | — | — | Awaiting Test |
+| Inspire 2 | — | — | — | — | Awaiting Test |
+| Mavic Pro | — | — | — | — | Awaiting Test |
+| Mavic Air | — | — | — | — | Awaiting Test |
+| Phantom 4 Series (Pro, Adv, V2.0) | — | — | — | — | Awaiting Test |
+| Matrice 600 / 600 Pro | — | — | — | — | Awaiting Test |
+| Phantom 3 Series | — | — | — | — | Awaiting Test |
+| Inspire 1 / Pro / RAW | — | — | — | — | Awaiting Test |
+| Matrice 100 | — | — | — | — | Awaiting Test |
 
 **Legend:** ✅ Pass · ⚠️ Partial · ❌ Fail · — Not tested
+
+Models with "Awaiting Test" should be theoretically supported because DJI MSDK v4 supports these models. But to be reliable testing drone models with WenuLink is crucial.
 
 > Help us fill this matrix! Run the tests below with your hardware and [submit a compatibility report](https://github.com/WenuLink/wenu-link-android/issues/new?template=compatibility-report.yml).
 
