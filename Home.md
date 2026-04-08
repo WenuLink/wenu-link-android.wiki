@@ -4,4 +4,4 @@ Welcome to the wenu-link-android wiki!
 
 - [Getting Started](GettingStarted) — Set up your environment, configure API keys, and run the WenuLink app for the first time.
 - [Example Use Cases](Example-Use-Cases) — Discover what you can do with WenuLink: flight plans, video capture, and photogrammetry.
-- [Test Procedures](Test-Procedures) — Step-by-step test protocols for verifying use case compatibility across drone models.
+- [Drone Compatibility  & Test Procedures](Drone-Compatibility-&-Test-Procedures) — Step-by-step test protocols for verifying use case compatibility across drone models.
