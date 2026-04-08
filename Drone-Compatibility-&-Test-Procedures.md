@@ -12,6 +12,7 @@ The table below summarizes which drone models have been tested with WenuLink and
 
 | Drone Model | App Version | Flight Plan | Video Capture | Photogrammetry | Reported By |
 |-------------|-------------|:-----------:|:-------------:|:--------------:|-------------|
+| DJI Mavic 2 Pro | f18a6f8 | ⚠️ Partial | — | — | TimonSchreiber [#20](https://github.com/WenuLink/wenu-link-android/issues/20) |
 | *No reports yet* | — | — | — | — | — |
 
 **Legend:** ✅ Pass · ⚠️ Partial · ❌ Fail · — Not tested
