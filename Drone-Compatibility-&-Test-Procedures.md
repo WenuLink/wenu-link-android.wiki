@@ -59,13 +59,26 @@ Verify that a multi-waypoint mission created in a MAVLink GCS can be uploaded to
 
 | Requirement | Details |
 |-------------|---------|
-| DJI drone | Powered on, GPS lock acquired, propellers attached (or removed for bench test) |
+| DJI drone | Powered on. **For indoor/bench tests, remove all propellers.** |
 | Remote controller | Connected to the Android device via USB |
 | Android device | WenuLink installed, MAVLink service enabled |
-| GCS software | QGroundControl or Mission Planner running on a PC in the same network |
-| Network | Android device and GCS on the same local network (Wi-Fi or USB tethering) |
-| MAVLink endpoint | Configured in WenuLink (see [Getting Started](GettingStarted)) |
-| Flight area | Open outdoor area with GPS coverage, or DJI simulator for bench testing |
+| GCS software | QGroundControl or Mission Planner |
+| Network | Android device and GCS on the same local network |
+| MAVLink endpoint | Configured in WenuLink |
+| Flight area | Outdoor area with GPS lock. (Limited functionality in Bench Test) |
+
+<details>
+<summary><b>💡 Bench Testing & Debugging Tips (Important)</b></summary>
+
+*   **Ignore Calibration Prompts:** When connecting to QGroundControl, you may see prompts for Accelerometer or Barometer calibration. **Do not attempt these.** DJI's proprietary flight controller does not support MAVLink-based sensor calibration.
+*   **GPS Dependency:** Functions like setting a "Home Position" or viewing position telemetry will not work indoors without a GPS lock.
+*   **Capturing Logs (Wireless ADB):** To capture `logcat` data while the Remote Controller is plugged into the phone's USB port:
+    1. Connect the phone to a PC via USB first.
+    2. Enable Wireless ADB via terminal: `adb tcpip 5555`.
+    3. Disconnect USB and find your phone's IP address.
+    4. Connect wirelessly: `adb connect <PHONE_IP>:5555`.
+    5. You can now plug the RC into the phone and still run `adb logcat` from your PC.
+</details>
 
 ### Steps
 
