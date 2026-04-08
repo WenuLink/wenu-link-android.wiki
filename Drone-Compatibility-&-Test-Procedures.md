@@ -12,33 +12,38 @@ The table below summarizes which drone models have been tested with WenuLink and
 
 | Drone Model | App Version | Flight Plan | Video Capture | Photogrammetry | Reported By |
 |-------------|-------------|:-----------:|:-------------:|:--------------:|-------------|
-| DJI Mavic 2 Pro | f18a6f8 | ⚠️ Partial | — | — | TimonSchreiber [#20](https://github.com/WenuLink/wenu-link-android/issues/20) |
+| **Matrice Series** | | | | | |
 | Matrice 350 RTK | — | — | — | — | Awaiting Test |
+| Matrice 300 RTK | — | — | — | — | Awaiting Test |
+| Matrice 200 V2, 210 V2, 210 RTK V2 | — | — | — | — | Awaiting Test |
+| Matrice 200, 210, 210 RTK | — | — | — | — | Awaiting Test |
+| Matrice 600, 600 Pro (incl. RTK) | — | — | — | — | Awaiting Test |
+| Matrice 100 (incl. X3, X5, X5R) | — | — | — | — | Awaiting Test |
+| **Mavic Series** | | | | | |
+| DJI Mavic 2 Pro | f18a6f8 | ⚠️ Partial | — | — | TimonSchreiber [#20](https://github.com/WenuLink/wenu-link-android/issues/20) |
+| Mavic 2 Zoom | — | — | — | — | Awaiting Test |
+| Mavic 2 Enterprise (Zoom/Dual/Advanced) | — | — | — | — | Awaiting Test |
+| Mavic Pro | — | — | — | — | Awaiting Test |
+| Mavic Air 2 | — | — | — | — | Awaiting Test |
 | DJI Air 2S | — | — | — | — | Awaiting Test |
+| Mavic Air | — | — | — | — | Awaiting Test |
+| **Mini Series** | | | | | |
 | DJI Mini 2 | — | — | — | — | Awaiting Test |
 | DJI Mini SE | — | — | — | — | Awaiting Test |
-| Mavic 2 Enterprise Advanced | — | — | — | — | Awaiting Test |
-| Mavic Air 2 | — | — | — | — | Awaiting Test |
 | Mavic Mini | — | — | — | — | Awaiting Test |
-| Matrice 300 RTK | — | — | — | — | Awaiting Test |
-| Matrice 200 / 210 V2 Series | — | — | — | — | Awaiting Test |
-| Phantom 4 RTK | — | — | — | — | Awaiting Test |
-| Mavic 2 Enterprise / Dual | — | — | — | — | Awaiting Test |
-| Mavic 2 Zoom | — | — | — | — | Awaiting Test |
-| Spark | — | — | — | — | Awaiting Test |
-| Matrice 200 / 210 Series | — | — | — | — | Awaiting Test |
+| **Phantom Series** | | | | | |
+| Phantom 4 RTK / P4 Multispectral | — | — | — | — | Awaiting Test |
+| Phantom 4 Pro V2.0 | — | — | — | — | Awaiting Test |
+| Phantom 4, 4 Pro, 4 Advanced | — | — | — | — | Awaiting Test |
+| Phantom 3 (Standard, Adv, 4K, Prof) | — | — | — | — | Awaiting Test |
+| **Inspire Series** | | | | | |
 | Inspire 2 | — | — | — | — | Awaiting Test |
-| Mavic Pro | — | — | — | — | Awaiting Test |
-| Mavic Air | — | — | — | — | Awaiting Test |
-| Phantom 4 Series (Pro, Adv, V2.0) | — | — | — | — | Awaiting Test |
-| Matrice 600 / 600 Pro | — | — | — | — | Awaiting Test |
-| Phantom 3 Series | — | — | — | — | Awaiting Test |
-| Inspire 1 / Pro / RAW | — | — | — | — | Awaiting Test |
-| Matrice 100 | — | — | — | — | Awaiting Test |
-
+| Inspire 1, 1 Pro, 1 RAW | — | — | — | — | Awaiting Test |
+| **Spark** | | | | | |
+| Spark | — | — | — | — | Awaiting Test |
 **Legend:** ✅ Pass · ⚠️ Partial · ❌ Fail · — Not tested
 
-Models with "Awaiting Test" should be theoretically supported because DJI MSDK v4 supports these models. But to be reliable testing drone models with WenuLink is crucial.
+Models with "Awaiting Test" should be theoretically supported because [DJI MSDK v4 supports these models](https://sdk-forum.dji.net/hc/en-us/articles/25516653720601-What-devices-does-Mobile-SDK-4-support?brand_id=1017958). But to be reliable testing drone models with WenuLink is crucial.
 
 > Help us fill this matrix! Run the tests below with your hardware and [submit a compatibility report](https://github.com/WenuLink/wenu-link-android/issues/new?template=compatibility-report.yml).
 
