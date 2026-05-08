@@ -78,6 +78,7 @@ Verify that a multi-waypoint mission created in a MAVLink GCS can be uploaded to
     3. Disconnect USB and find your phone's IP address.
     4. Connect wirelessly: `adb connect <PHONE_IP>:5555`.
     5. You can now plug the RC into the phone and still run `adb logcat` from your PC.
+*   **LogCat filter**: For outdoor diagnostic sessions, set the Android Studio logcat filter to `package:org.WenuLink` only (no level filter), to get all the useful output.
 </details>
 
 ### Steps
