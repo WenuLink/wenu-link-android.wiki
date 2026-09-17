@@ -34,7 +34,7 @@ The table below summarizes which drone models have been tested with WenuLink and
 | **Phantom Series** | | | | | |
 | Phantom 4 RTK / P4 Multispectral | — | — | — | — | Awaiting Test |
 | Phantom 4 Pro V2.0 | — | — | — | — | Awaiting Test |
-| Phantom 4, 4 Pro, 4 Advanced | — | — | — | — | Awaiting Test |
+| Phantom 4, 4 Pro, 4 Advanced | v0.1.1-alpha | ⚠️ Partial | ✅ Pass | — | Angel Ayala _Awaiting Report_ |
 | Phantom 3 (Standard, Adv, 4K, Prof) | — | — | — | — | Awaiting Test |
 | **Inspire Series** | | | | | |
 | Inspire 2 | — | — | — | — | Awaiting Test |
